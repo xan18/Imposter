@@ -1,0 +1,14 @@
+{
+  "name": "imposter",
+  "version": "1.0.0",
+  "description": "Local clone of impostiq.github.io",
+  "scripts": {
+    "dev": "http-server . -a 127.0.0.1 -p 4173 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
